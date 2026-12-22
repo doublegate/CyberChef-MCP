@@ -84,7 +84,7 @@
     "css-loader": "^7.1.4",
     "eslint": "^10.15.0",
     "eslint-plugin-jsdoc": "^65.4.12",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "globals": "^17.14.0",
     "grunt": "^1.6.3",
     "grunt-concurrent": "^3.0.0",
